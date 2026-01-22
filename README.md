@@ -38,9 +38,9 @@ Three models were trained:
 ##  Model Performance
 | Model | Accuracy Score |
 |------|---------------|
-| ID3 (Entropy) | ~0.74 |
-| CART (Gini) | ~0.76 |
-| Random Forest | **~0.82+** |
+| ID3 (Entropy) | 0.77 |
+| CART (Gini) | 0.75 |
+| Random Forest | **0.79+** |
 
 Random Forest performed best because it combines multiple trees and reduces overfitting.
 
@@ -59,6 +59,6 @@ You can find all training and evaluation code inside the notebook / script inclu
 ---
 
 ##  Dependencies
-To run the project, install:
+To run the code  install:
 ```bash
 pip install pandas scikit-learn
